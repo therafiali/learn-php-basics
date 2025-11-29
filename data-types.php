@@ -1,0 +1,47 @@
+
+<?php
+//  Integer 
+
+$age = 25;
+
+echo $age //output 25
+
+?>
+
+
+
+
+
+<?php
+// 2. Float 
+//  A float is a number with a decimal point or in exponential form.
+$price = 99.99;
+echo $price
+
+?>
+
+
+
+<?php
+// 3. String
+
+$name = "Rafi";
+
+echo $name;  //Rafi
+echo "hello $name"; //hello Rafi
+echo 'hello $name'; //hello $name
+
+?>
+
+<?php
+// 4. Boolean
+$isActive = true;
+
+if ($isActive){
+    echo "Active";
+}
+
+?>
+
+
+
