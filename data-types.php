@@ -1,3 +1,5 @@
+<!-- Scaler Data Types -->
+
 
 <?php
 //  Integer 
@@ -37,7 +39,7 @@ echo 'hello $name'; //hello $name
 // 4. Boolean
 $isActive = true;
 
-if ($isActive){
+if ($isActive) {
     echo "Active";
 }
 
@@ -45,3 +47,28 @@ if ($isActive){
 
 
 
+<!-- Compound Data Types -->
+
+
+<?php
+// 1.Array
+$colors = ["red", "green", "blue"];
+
+echo $colors[0]
+
+
+?>
+
+
+<?php 
+// 2. Objects
+
+class Car {
+    public $brand = "Toyota";
+}
+
+$car = new Car();
+
+echo $car->brand;
+
+?>
