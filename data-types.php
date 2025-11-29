@@ -60,15 +60,32 @@ echo $colors[0]
 ?>
 
 
-<?php 
+<?php
 // 2. Objects
 
-class Car {
+class Car
+{
     public $brand = "Toyota";
 }
 
 $car = new Car();
 
 echo $car->brand;
+
+?>
+
+
+<!-- Special Data Types -->
+
+<?php
+// 1.NULL
+$x = NULL;
+var_dump($x)
+?>
+
+<?php
+// 2.Resource
+$handle = fopen("file.txt", "r");
+var_dump($handle)
 
 ?>
